@@ -1,0 +1,644 @@
+{
+  "duration": 122.5,
+  "zh": [
+    {
+      "cue_id": "01",
+      "text": "开口有困难时，",
+      "emphasis": "开口有困难",
+      "start": 0.7,
+      "end": 2.195
+    },
+    {
+      "cue_id": "01",
+      "text": "续语传心帮你听懂对方、",
+      "emphasis": "听懂对方",
+      "start": 2.195,
+      "end": 4.45
+    },
+    {
+      "cue_id": "01",
+      "text": "组织想法，再把选好的话说出来。",
+      "emphasis": "说出来",
+      "start": 4.45,
+      "end": 7.18
+    },
+    {
+      "cue_id": "02",
+      "text": "先在首页听示例，",
+      "emphasis": "听示例",
+      "start": 8.6,
+      "end": 10.275
+    },
+    {
+      "cue_id": "02",
+      "text": "看看怎么朗读、打断和修订。",
+      "emphasis": "朗读、打断和修订",
+      "start": 10.275,
+      "end": 12.945
+    },
+    {
+      "cue_id": "02",
+      "text": "准备好后，点开始说话。",
+      "emphasis": "开始说话",
+      "start": 12.945,
+      "end": 15.38
+    },
+    {
+      "cue_id": "03",
+      "text": "可以自己输入，",
+      "emphasis": "自己输入",
+      "start": 18.6,
+      "end": 19.865
+    },
+    {
+      "cue_id": "03",
+      "text": "也可以选一句起手句。",
+      "emphasis": "起手句",
+      "start": 19.865,
+      "end": 21.895
+    },
+    {
+      "cue_id": "03",
+      "text": "常用的话存为短语，",
+      "emphasis": "存为短语",
+      "start": 21.895,
+      "end": 24.0
+    },
+    {
+      "cue_id": "03",
+      "text": "下次一点就能放回草稿。",
+      "emphasis": "草稿",
+      "start": 24.0,
+      "end": 26.28
+    },
+    {
+      "cue_id": "04",
+      "text": "点听对方说，征得同意后录音。",
+      "emphasis": "听对方说",
+      "start": 29.6,
+      "end": 32.615
+    },
+    {
+      "cue_id": "04",
+      "text": "对方的提问会变成文字。",
+      "emphasis": "变成文字",
+      "start": 32.615,
+      "end": 35.05
+    },
+    {
+      "cue_id": "05",
+      "text": "先校对转写，再点给我几个说法。",
+      "emphasis": "校对转写",
+      "start": 36.5,
+      "end": 39.475
+    },
+    {
+      "cue_id": "05",
+      "text": "人工智能会给你不同的答法。",
+      "emphasis": "不同的答法",
+      "start": 39.475,
+      "end": 42.23
+    },
+    {
+      "cue_id": "06",
+      "text": "写几个关键词：",
+      "emphasis": "关键词",
+      "start": 43.5,
+      "end": 45.025
+    },
+    {
+      "cue_id": "06",
+      "text": "不加份、少盐、不辣。",
+      "emphasis": "少盐、不辣",
+      "start": 45.025,
+      "end": 47.59
+    },
+    {
+      "cue_id": "06",
+      "text": "点按这个意思写。",
+      "emphasis": "按这个意思写",
+      "start": 47.59,
+      "end": 49.26
+    },
+    {
+      "cue_id": "07",
+      "text": "人工智能按你的意思",
+      "emphasis": "你的意思",
+      "start": 50.5,
+      "end": 52.525
+    },
+    {
+      "cue_id": "07",
+      "text": "续写成完整回复。",
+      "emphasis": "完整回复",
+      "start": 52.525,
+      "end": 53.595
+    },
+    {
+      "cue_id": "07",
+      "text": "你可以改一改，再决定念哪一句。",
+      "emphasis": "改一改",
+      "start": 53.595,
+      "end": 57.04
+    },
+    {
+      "cue_id": "08",
+      "text": "说不出完整句也可以。",
+      "emphasis": "也可以",
+      "start": 58.5,
+      "end": 60.59
+    },
+    {
+      "cue_id": "08",
+      "text": "切到我自己说，",
+      "emphasis": "我自己说",
+      "start": 60.59,
+      "end": 62.18
+    },
+    {
+      "cue_id": "08",
+      "text": "录下能说出的几个词。",
+      "emphasis": "几个词",
+      "start": 62.18,
+      "end": 64.0
+    },
+    {
+      "cue_id": "09",
+      "text": "人工智能把这些片段理顺，",
+      "emphasis": "片段理顺",
+      "start": 65.5,
+      "end": 67.895
+    },
+    {
+      "cue_id": "09",
+      "text": "给你几个完整句子。",
+      "emphasis": "完整句子",
+      "start": 67.895,
+      "end": 69.63
+    },
+    {
+      "cue_id": "09",
+      "text": "你来选，朗读前也能再改。",
+      "emphasis": "你来选",
+      "start": 69.63,
+      "end": 72.07
+    },
+    {
+      "cue_id": "10",
+      "text": "选朗读语言和设备音色，先试听。",
+      "emphasis": "先试听",
+      "start": 73.5,
+      "end": 76.915
+    },
+    {
+      "cue_id": "10",
+      "text": "点念出来后，还能继续写下一句。",
+      "emphasis": "继续写下一句",
+      "start": 76.915,
+      "end": 79.94
+    },
+    {
+      "cue_id": "example",
+      "text": "不用加份了，",
+      "emphasis": "不用加份",
+      "start": 82.0,
+      "end": 83.165
+    },
+    {
+      "cue_id": "example",
+      "text": "麻烦少放盐，不要辣。",
+      "emphasis": "少放盐，不要辣",
+      "start": 83.165,
+      "end": 85.35
+    },
+    {
+      "cue_id": "11",
+      "text": "可以随时停止。",
+      "emphasis": "随时停止",
+      "start": 88.5,
+      "end": 90.03
+    },
+    {
+      "cue_id": "11",
+      "text": "记录会保留念到哪里。",
+      "emphasis": "念到哪里",
+      "start": 90.03,
+      "end": 92.285
+    },
+    {
+      "cue_id": "11",
+      "text": "把这句放回草稿，改好再念。",
+      "emphasis": "改好再念",
+      "start": 92.285,
+      "end": 95.07
+    },
+    {
+      "cue_id": "12",
+      "text": "不方便出声，就点显示给他看。",
+      "emphasis": "显示给他看",
+      "start": 96.5,
+      "end": 99.415
+    },
+    {
+      "cue_id": "12",
+      "text": "整句话会以大字显示。",
+      "emphasis": "大字显示",
+      "start": 99.415,
+      "end": 101.73
+    },
+    {
+      "cue_id": "13",
+      "text": "不用麦克风也能手打问题，",
+      "emphasis": "手打问题",
+      "start": 103.5,
+      "end": 105.875
+    },
+    {
+      "cue_id": "13",
+      "text": "或试用示例。",
+      "emphasis": "试用示例",
+      "start": 105.875,
+      "end": 107.195
+    },
+    {
+      "cue_id": "13",
+      "text": "高级设置还能切换语音识别服务。",
+      "emphasis": "语音识别服务",
+      "start": 107.195,
+      "end": 110.38
+    },
+    {
+      "cue_id": "14",
+      "text": "文字能放大，",
+      "emphasis": "文字能放大",
+      "start": 112.2,
+      "end": 113.37
+    },
+    {
+      "cue_id": "14",
+      "text": "也有高对比和暗色模式。",
+      "emphasis": "高对比和暗色模式",
+      "start": 113.37,
+      "end": 115.795
+    },
+    {
+      "cue_id": "14",
+      "text": "中英文随时切换。",
+      "emphasis": "中英文",
+      "start": 115.795,
+      "end": 117.92
+    },
+    {
+      "cue_id": "14",
+      "text": "想说什么，由你决定。",
+      "emphasis": "由你决定",
+      "start": 117.92,
+      "end": 120.16
+    }
+  ],
+  "en": [
+    {
+      "cue_id": "01",
+      "text": "When speaking is hard,",
+      "emphasis": "speaking is hard",
+      "start": 0.7,
+      "end": 2.28
+    },
+    {
+      "cue_id": "01",
+      "text": "Xuyu helps you find your words",
+      "emphasis": "find your words",
+      "start": 2.28,
+      "end": 4.19
+    },
+    {
+      "cue_id": "01",
+      "text": "and say them at your own pace.",
+      "emphasis": "your own pace",
+      "start": 4.19,
+      "end": 6.03
+    },
+    {
+      "cue_id": "02",
+      "text": "Try the home page demo",
+      "emphasis": "home page demo",
+      "start": 8.6,
+      "end": 10.113
+    },
+    {
+      "cue_id": "02",
+      "text": "to hear a message,",
+      "emphasis": "hear a message",
+      "start": 10.113,
+      "end": 11.38
+    },
+    {
+      "cue_id": "02",
+      "text": "interrupt it, and revise it.",
+      "emphasis": "revise it",
+      "start": 11.38,
+      "end": 13.67
+    },
+    {
+      "cue_id": "02",
+      "text": "Then open the studio.",
+      "emphasis": "open the studio",
+      "start": 13.67,
+      "end": 15.37
+    },
+    {
+      "cue_id": "03",
+      "text": "Type your own message",
+      "emphasis": "your own message",
+      "start": 18.6,
+      "end": 19.84
+    },
+    {
+      "cue_id": "03",
+      "text": "or choose a starter.",
+      "emphasis": "a starter",
+      "start": 19.84,
+      "end": 21.3
+    },
+    {
+      "cue_id": "03",
+      "text": "Save anything you often say as a phrase,",
+      "emphasis": "as a phrase",
+      "start": 21.3,
+      "end": 24.07
+    },
+    {
+      "cue_id": "03",
+      "text": "and tap it to reuse it.",
+      "emphasis": "reuse it",
+      "start": 24.07,
+      "end": 25.64
+    },
+    {
+      "cue_id": "04",
+      "text": "Choose Hear them out,",
+      "emphasis": "Hear them out",
+      "start": 29.6,
+      "end": 30.8
+    },
+    {
+      "cue_id": "04",
+      "text": "then record with permission.",
+      "emphasis": "record with permission",
+      "start": 30.8,
+      "end": 32.595
+    },
+    {
+      "cue_id": "04",
+      "text": "The other person's question appears as text.",
+      "emphasis": "appears as text",
+      "start": 32.595,
+      "end": 35.36
+    },
+    {
+      "cue_id": "05",
+      "text": "Correct the transcript if needed.",
+      "emphasis": "Correct the transcript",
+      "start": 36.5,
+      "end": 38.67
+    },
+    {
+      "cue_id": "05",
+      "text": "Tap Suggest replies",
+      "emphasis": "Suggest replies",
+      "start": 38.67,
+      "end": 39.856
+    },
+    {
+      "cue_id": "05",
+      "text": "to get different ways to answer.",
+      "emphasis": "ways to answer",
+      "start": 39.856,
+      "end": 41.83
+    },
+    {
+      "cue_id": "06",
+      "text": "Add a few words:",
+      "emphasis": "a few words",
+      "start": 43.5,
+      "end": 44.66
+    },
+    {
+      "cue_id": "06",
+      "text": "no extra serving, less salt, not spicy.",
+      "emphasis": "less salt, not spicy",
+      "start": 44.66,
+      "end": 47.74
+    },
+    {
+      "cue_id": "06",
+      "text": "Tap Shape my reply.",
+      "emphasis": "Shape my reply",
+      "start": 47.74,
+      "end": 49.23
+    },
+    {
+      "cue_id": "07",
+      "text": "Xuyu turns those clues into full replies.",
+      "emphasis": "full replies",
+      "start": 50.5,
+      "end": 53.41
+    },
+    {
+      "cue_id": "07",
+      "text": "Edit one to make it yours,",
+      "emphasis": "make it yours",
+      "start": 53.41,
+      "end": 55.08
+    },
+    {
+      "cue_id": "07",
+      "text": "or choose it to speak.",
+      "emphasis": "speak",
+      "start": 55.08,
+      "end": 56.51
+    },
+    {
+      "cue_id": "08",
+      "text": "If a full sentence is hard to say,",
+      "emphasis": "hard to say",
+      "start": 58.5,
+      "end": 60.945
+    },
+    {
+      "cue_id": "08",
+      "text": "choose I'll speak",
+      "emphasis": "I'll speak",
+      "start": 60.945,
+      "end": 62.05
+    },
+    {
+      "cue_id": "08",
+      "text": "and record the words you can manage.",
+      "emphasis": "the words you can manage",
+      "start": 62.05,
+      "end": 64.24
+    },
+    {
+      "cue_id": "09",
+      "text": "Xuyu turns those fragments into complete sentences.",
+      "emphasis": "complete sentences",
+      "start": 65.5,
+      "end": 68.365
+    },
+    {
+      "cue_id": "09",
+      "text": "You choose what fits",
+      "emphasis": "what fits",
+      "start": 68.365,
+      "end": 69.82
+    },
+    {
+      "cue_id": "09",
+      "text": "and can edit it before speaking.",
+      "emphasis": "edit it",
+      "start": 69.82,
+      "end": 72.17
+    },
+    {
+      "cue_id": "10",
+      "text": "Pick a speech language and device voice.",
+      "emphasis": "device voice",
+      "start": 73.5,
+      "end": 76.175
+    },
+    {
+      "cue_id": "10",
+      "text": "Preview it, then press Speak.",
+      "emphasis": "press Speak",
+      "start": 76.175,
+      "end": 78.35
+    },
+    {
+      "cue_id": "10",
+      "text": "You can keep writing the next line.",
+      "emphasis": "keep writing",
+      "start": 78.35,
+      "end": 80.51
+    },
+    {
+      "cue_id": "example",
+      "text": "No extra, thanks.",
+      "emphasis": "No extra",
+      "start": 82.0,
+      "end": 83.275
+    },
+    {
+      "cue_id": "example",
+      "text": "Could you use less salt",
+      "emphasis": "less salt",
+      "start": 83.275,
+      "end": 85.327
+    },
+    {
+      "cue_id": "example",
+      "text": "and make it mild?",
+      "emphasis": "make it mild",
+      "start": 85.327,
+      "end": 86.46
+    },
+    {
+      "cue_id": "11",
+      "text": "Stop any time.",
+      "emphasis": "Stop any time",
+      "start": 88.5,
+      "end": 89.8
+    },
+    {
+      "cue_id": "11",
+      "text": "History shows where you left off.",
+      "emphasis": "where you left off",
+      "start": 89.8,
+      "end": 91.645
+    },
+    {
+      "cue_id": "11",
+      "text": "Bring the line back,",
+      "emphasis": "Bring the line back",
+      "start": 91.645,
+      "end": 92.95
+    },
+    {
+      "cue_id": "11",
+      "text": "revise it, and speak again.",
+      "emphasis": "speak again",
+      "start": 92.95,
+      "end": 95.05
+    },
+    {
+      "cue_id": "12",
+      "text": "When speaking out loud isn't right,",
+      "emphasis": "speaking out loud",
+      "start": 96.5,
+      "end": 98.315
+    },
+    {
+      "cue_id": "12",
+      "text": "tap Show message.",
+      "emphasis": "Show message",
+      "start": 98.315,
+      "end": 99.585
+    },
+    {
+      "cue_id": "12",
+      "text": "The other person can read it in large type.",
+      "emphasis": "large type",
+      "start": 99.585,
+      "end": 102.13
+    },
+    {
+      "cue_id": "13",
+      "text": "You can also type a question",
+      "emphasis": "type a question",
+      "start": 103.5,
+      "end": 105.368
+    },
+    {
+      "cue_id": "13",
+      "text": "or try a sample without a microphone.",
+      "emphasis": "without a microphone",
+      "start": 105.368,
+      "end": 107.58
+    },
+    {
+      "cue_id": "13",
+      "text": "Advanced settings let you choose",
+      "emphasis": "Advanced settings",
+      "start": 107.58,
+      "end": 109.554
+    },
+    {
+      "cue_id": "13",
+      "text": "your recognition service.",
+      "emphasis": "recognition service",
+      "start": 109.554,
+      "end": 110.94
+    },
+    {
+      "cue_id": "14",
+      "text": "Use larger type, high contrast, or dark mode.",
+      "emphasis": "larger type",
+      "start": 112.2,
+      "end": 115.685
+    },
+    {
+      "cue_id": "14",
+      "text": "Switch between Chinese and English anytime.",
+      "emphasis": "Chinese and English",
+      "start": 115.685,
+      "end": 118.155
+    },
+    {
+      "cue_id": "14",
+      "text": "What you say is always up to you.",
+      "emphasis": "up to you",
+      "start": 118.155,
+      "end": 121.18
+    }
+  ]
+}

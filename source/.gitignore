@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+*.log
+# 本地调试产物
+.*.png
+bi-*.png
+shot-*.png
+live-*.png
+test-out.json
+patch*.py
+scan-en.mjs
+pages-on.mjs
+dbg-*.mjs
+verify-*.mjs
+serve*.mjs
+tsconfig.tsbuildinfo
+.serve*.log
+.server.log

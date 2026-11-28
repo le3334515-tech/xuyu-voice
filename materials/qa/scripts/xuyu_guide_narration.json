@@ -1,0 +1,20 @@
+{
+  "duration": 122.5,
+  "cues": [
+    {"id": "01", "start": 0.7, "end": 7.5, "zh": "开口有困难时，续语传心帮你听懂对方、组织想法，再把选好的话说出来。", "en": "When speaking is hard, Xuyu helps you find your words and say them at your own pace."},
+    {"id": "02", "start": 8.6, "end": 17.3, "zh": "先在首页听示例，看看怎么朗读、打断和修订。准备好后，点开始说话。", "en": "Try the home page demo to hear a message, interrupt it, and revise it. Then open the studio."},
+    {"id": "03", "start": 18.6, "end": 28.3, "zh": "可以自己输入，也可以选一句起手句。常用的话存为短语，下次一点就能放回草稿。", "en": "Type your own message or choose a starter. Save anything you often say as a phrase, and tap it to reuse it."},
+    {"id": "04", "start": 29.6, "end": 35.6, "zh": "点听对方说，征得同意后录音。对方的提问会变成文字。", "en": "Choose Hear them out, then record with permission. The other person's question appears as text."},
+    {"id": "05", "start": 36.5, "end": 42.5, "zh": "先校对转写，再点给我几个说法。人工智能会给你不同的答法。", "en": "Correct the transcript if needed. Tap Suggest replies to get different ways to answer."},
+    {"id": "06", "start": 43.5, "end": 49.5, "zh": "写几个关键词：不加份、少盐、不辣。点按这个意思写。", "en": "Add a few words: no extra serving, less salt, not spicy. Tap Shape my reply."},
+    {"id": "07", "start": 50.5, "end": 57.3, "zh": "人工智能按你的意思续写成完整回复。你可以改一改，再决定念哪一句。", "en": "Xuyu turns those clues into full replies. Edit one to make it yours, or choose it to speak."},
+    {"id": "08", "start": 58.5, "end": 64.5, "zh": "说不出完整句也可以。切到我自己说，录下能说出的几个词。", "en": "If a full sentence is hard to say, choose I'll speak and record the words you can manage."},
+    {"id": "09", "start": 65.5, "end": 72.4, "zh": "人工智能把这些片段理顺，给你几个完整句子。你来选，朗读前也能再改。", "en": "Xuyu turns those fragments into complete sentences. You choose what fits and can edit it before speaking."},
+    {"id": "10", "start": 73.5, "end": 81.2, "zh": "选朗读语言和设备音色，先试听。点念出来后，还能继续写下一句。", "en": "Pick a speech language and device voice. Preview it, then press Speak. You can keep writing the next line."},
+    {"id": "example", "start": 82.0, "end": 87.52, "zh": "不用加份了，麻烦少放盐，不要辣。", "en": "No extra, thanks. Could you use less salt and make it mild?"},
+    {"id": "11", "start": 88.5, "end": 95.3, "zh": "可以随时停止。记录会保留念到哪里。把这句放回草稿，改好再念。", "en": "Stop any time. History shows where you left off. Bring the line back, revise it, and speak again."},
+    {"id": "12", "start": 96.5, "end": 102.4, "zh": "不方便出声，就点显示给他看。整句话会以大字显示。", "en": "When speaking out loud isn't right, tap Show message. The other person can read it in large type."},
+    {"id": "13", "start": 103.5, "end": 111.2, "zh": "不用麦克风也能手打问题，或试用示例。高级设置还能切换语音识别服务。", "en": "You can also type a question or try a sample without a microphone. Advanced settings let you choose your recognition service."},
+    {"id": "14", "start": 112.2, "end": 121.5, "zh": "文字能放大，也有高对比和暗色模式。中英文随时切换。想说什么，由你决定。", "en": "Use larger type, high contrast, or dark mode. Switch between Chinese and English anytime. What you say is always up to you."}
+  ]
+}
